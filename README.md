@@ -2,7 +2,7 @@
 
 **`Aprendiz/Desenvolvedor FrontEnd`**
 
-Me chamo Arthur Victor Freire Pinheiro, tenho 16 anos e sou natural do Rio Grande do Norte. Atualmente estou cursando informática no ensino medio do IFRN. sou fascinado por tecnologia e quero viver desse universo incrível e cheio de possibilidades! 
+Me chamo Arthur Victor Freire Pinheiro, tenho 16 anos e sou natural do Rio Grande do Norte. Atualmente estou cursando informática no ensino medio do IFRN. Sou fascinado por tecnologia e quero viver desse universo incrível e cheio de possibilidades! 
 
 <div> 
 <a href="https://www.instagram.com/arthur.vpin/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
