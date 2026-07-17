@@ -6,7 +6,6 @@ Me chamo Arthur Victor Freire Pinheiro, tenho 16 anos e sou natural do Rio Grand
 
 <div> 
 <a href="https://www.instagram.com/arthur.vpin/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href = "arthurpinheiro0912@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
 
 ---
